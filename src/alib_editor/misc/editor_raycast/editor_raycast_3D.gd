@@ -5,6 +5,7 @@ const Intercept3D = preload("res://addons/_lib/brohd/src/alib_editor/misc/editor
 const ToolBase = preload("res://addons/_lib/brohd/src/alib_runtime/controller/viewport_raycast/component/base/tool_base.gd")
 const Raycast = preload("res://addons/_lib/brohd/src/alib_editor/misc/editor_raycast/component/3D/raycast_3D.gd")
 
+#! gdp-strip-cast PE_STRIP_CAST_SCRIPT
 const PE_STRIP_CAST_SCRIPT = preload("res://addons/_lib/brohd/src/alib_editor/misc/editor_raycast/editor_raycast_3D.gd")
 static func get_singleton_name() -> String:
 	return "EditorRaycast3D"

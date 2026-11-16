@@ -5,7 +5,7 @@ const Form = preload("res://addons/_lib/dialog_form/src/form.gd")
 
 
 
- #Use 'PE_STRIP_CAST_SCRIPT' to auto strip type casts with plugin exporter, if the class is not a global name
+#! gdp-strip-cast PE_STRIP_CAST_SCRIPT
 const PE_STRIP_CAST_SCRIPT = preload("res://addons/_lib/brohd/src/collections/collection_singleton.gd")
 static func get_singleton_name() -> String:
 	return "CollectionSingleton"
