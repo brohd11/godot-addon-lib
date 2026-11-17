@@ -1,8 +1,6 @@
 @tool
 extends Node
 
-const BACKPORTED = 100
-
 const ThemeColor = preload("uid://dsukbd2hmebmw") #! resolve ALibEditor.Utils.UEditorTheme.ThemeColor
 const UNode = preload("uid://dsywt12xnn7oh") #! resolve ALibRuntime.Utils.UNode
 

@@ -7,8 +7,6 @@ const UTexture = preload("res://addons/_lib/brohd/src/alib_runtime/utils/u_textu
 
 const ICON_DEFAULT_SIZE = Vector2(16,16)
 
-const BACKPORTED = 100
-
 var popup_items_dict:Dictionary = {}
 
 var mouse_helper :MouseHelper
@@ -382,8 +380,7 @@ class MouseHelper:
 		if selected_node is PopupMenu:
 			selected_node.popup_hide.connect(stop_timer)
 			if callable == null:
-				if BACKPORTED >= 4:
-					timer_elapsed.connect(hide_popup)
+				timer_elapsed.connect(hide_popup)
 			else:
 				timer_elapsed.connect(callable)
 		else:

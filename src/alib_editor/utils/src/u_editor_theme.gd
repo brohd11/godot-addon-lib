@@ -1,7 +1,5 @@
 extends RefCounted
 
-const BACKPORTED = 100
-
 const ThemeColor = preload("res://addons/_lib/brohd/src/alib_editor/utils/src/editor_theme/theme_color.gd")
 const ThemeSetter = preload("res://addons/_lib/brohd/src/alib_editor/utils/src/editor_theme/theme_setter.gd")
 
@@ -10,10 +8,6 @@ static func get_icon(icon_name:String, theme_type:String=&"EditorIcons"):
 	return icon
 
 static func get_icon_name(icon, theme_type:String=&"EditorIcons"):
-	if BACKPORTED < 2:
-		var path = new().get_script().resource_path
-		printerr("Cannot get icon list in backported plugin version 4.%s. Calling file: %s" % [BACKPORTED, path])
-		return ""
 	var icon_list = EditorInterface.get_editor_theme().get_icon_list(theme_type)
 	for icon_name in icon_list:
 		if icon == get_icon(icon_name, theme_type):
