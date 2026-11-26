@@ -2,5 +2,4 @@
 
 const FoldContainer = preload("uid://cired8e0beo1l") # res://addons/_lib/brohd/src/alib_runtime/ui/container/fold/fold_container.gd
 const LineSlider = preload("uid://dgkq7atn21a7j") # res://addons/_lib/brohd/src/alib_runtime/ui/line_slider/line_slider.gd
-const SplitWrapper = preload("uid://ceuhswngaxtvo") # res://addons/_lib/brohd/src/alib_runtime/ui/container/split_wrapper/split_wrapper.gd
 const VectorContainer = preload("uid://dmxa5afpv756t") # res://addons/_lib/brohd/src/alib_runtime/ui/container/vector/vector_container.gd

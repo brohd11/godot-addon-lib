@@ -1,6 +1,6 @@
 extends VBoxContainer
 
-const CollectionContainer = preload("res://addons/_lib/brohd/src/collections/class/collection_container.gd")
+const CollectionContainer = preload("uid://xet37p8u2gvo") #! resolve Collections.CollectionContainer
 
 var right_click_handler:UtilR.Nodes.PopupMenus.Placer
 var collection_container:CollectionContainer
